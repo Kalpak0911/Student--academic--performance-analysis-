@@ -1,0 +1,84 @@
+{
+  "dataset_note": "Synthetic teaching dataset; records do not describe real students.",
+  "student_count": 60,
+  "class_average": 71.03,
+  "class_median": 71.6,
+  "class_standard_deviation": 11.33,
+  "pass_count": 58,
+  "fail_count": 2,
+  "pass_percentage": 96.67,
+  "failure_percentage": 3.33,
+  "grade_thresholds": {
+    "A": "90-100",
+    "B": "80-89.99",
+    "C": "70-79.99",
+    "D": "60-69.99",
+    "E": "50-59.99",
+    "F": "below 50"
+  },
+  "pass_rule": "Pass when the mean across all five subjects is at least 50.",
+  "subject_averages": {
+    "Computer_Science": 74.03,
+    "English": 73.28,
+    "Science": 71.32,
+    "Mathematics": 69.23,
+    "History": 67.28
+  },
+  "strongest_subject": "Computer_Science",
+  "weakest_subject": "History",
+  "grade_distribution": {
+    "A": 3,
+    "B": 13,
+    "C": 19,
+    "D": 15,
+    "E": 8,
+    "F": 2
+  },
+  "attendance_average_pct": 88.98,
+  "attendance_mark_correlation": 0.179,
+  "students_requiring_improvement_count": 13,
+  "students_requiring_improvement_rule": "Average below 60 or attendance below 75%.",
+  "cleaning": {
+    "source_rows": 61,
+    "duplicate_rows_removed": 1,
+    "rows_without_identity_removed": 0,
+    "missing_values_before_cleaning": {
+      "Student_ID": 0,
+      "Name": 0,
+      "Class": 0,
+      "Mathematics": 1,
+      "Science": 1,
+      "English": 1,
+      "History": 0,
+      "Computer_Science": 1,
+      "Attendance_Pct": 1,
+      "Study_Hours_Per_Week": 0
+    },
+    "invalid_values_replaced_with_missing": {
+      "Mathematics": 0,
+      "Science": 0,
+      "English": 0,
+      "History": 1,
+      "Computer_Science": 0,
+      "Attendance_Pct": 1,
+      "Study_Hours_Per_Week": 0
+    },
+    "cleaned_rows": 60,
+    "missing_values_after_cleaning": {
+      "Student_ID": 0,
+      "Name": 0,
+      "Class": 0,
+      "Mathematics": 0,
+      "Science": 0,
+      "English": 0,
+      "History": 0,
+      "Computer_Science": 0,
+      "Attendance_Pct": 0,
+      "Study_Hours_Per_Week": 0,
+      "Average_Mark": 0,
+      "Grade": 0,
+      "Result": 0
+    },
+    "imputation_method": "Column median after range validation; rows lacking identity are removed."
+  }
+}

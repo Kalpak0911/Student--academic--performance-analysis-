@@ -1,0 +1,1 @@
+A reproducible Python project for cleaning and analyzing student marks, attendance, and study habits with Pandas, NumPy, and Matplotlib. Includes a deterministic synthetic CSV, grading and class insights, five charts, tests, and setup documentation.

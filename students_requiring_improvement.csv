@@ -1,0 +1,14 @@
+Student_ID,Name,Class,Average_Mark,Grade,Attendance_Pct,Result
+S006,Student 006,Grade 11,50.80,E,80.30,Pass
+S010,Student 010,Grade 11,52.80,E,58.00,Pass
+S018,Student 018,Grade 11,41.20,F,92.90,Fail
+S026,Student 026,Grade 11,65.00,D,73.10,Pass
+S028,Student 028,Grade 9,74.40,C,72.30,Pass
+S030,Student 030,Grade 11,59.60,E,89.90,Pass
+S039,Student 039,Grade 12,48.60,F,82.60,Fail
+S042,Student 042,Grade 11,52.40,E,100.00,Pass
+S043,Student 043,Grade 12,71.40,C,73.00,Pass
+S044,Student 044,Grade 9,56.40,E,76.50,Pass
+S050,Student 050,Grade 11,56.40,E,82.80,Pass
+S051,Student 051,Grade 12,53.00,E,89.90,Pass
+S052,Student 052,Grade 9,50.00,E,89.70,Pass
